@@ -1,2 +1,0 @@
-Rencana misi tiga perintah: TAKEOFF ke 25 m, LOITER_TURNS 1 putaran searah jarum jam di titik yang jaraknya 200,17 m dari home pada azimut 353° (terbaca dari kursor di waypoint 2)
-dan LAND di titik 20 m dari home ke arah datang supaya rollout tetap di dalam radius 30 m. Lingkaran putus-putus di home adalah WP Radius 30 m, bukan lingkaran loiter. Ukuran lingkaran loiter yang sebenarnya dibuktikan di track
