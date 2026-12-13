@@ -1,7 +1,7 @@
 # Misi Loiter 200 m Tercepat, Wahana Sayap Tetap
 
-Nama: **[ISI: nama lengkap]**
-Tanggal: 13 Desember 2026
+Nama: **[Muhammad Alif Dzakii Ikhsan Sofyan]**
+Tanggal: 6 Desember 2026
 Simulator: ArduPlane SITL (V4.8.0-dev, build d0846bf0), Mission Planner 1.3.83 (build 1.3.9384.38258)
 
 > Tanda **[ISI: ...]** berarti angka itu belum ada karena belum dijalankan. Semua angka lain berasal dari run yang benar-benar saya jalankan.
