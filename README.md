@@ -48,7 +48,7 @@ Screenshot pendukung: `bukti/04-log-waktu.png`.
 | Syarat | Status |
 |--------|--------|
 | Ada pesan "Loiter orbits complete" | Ya (4:07:30) |
-| Bukti 1 putaran penuh di track | **[ISI: jumlah putaran dari `bukti/03-track.png`]** |
+| Bukti 1 putaran penuh di track | **[2 jumlah putaran dari `bukti/03-track.png`]** |
 | Mendarat dan disarm dalam radius 30 m dari **home** | **[ISI: jarak berhenti dari home, diukur dengan Measure Distance]** |
 | Tidak ada pelanggaran fence | Tidak ada pesan fence di Messages run ini |
 | Disarm normal setelah menyentuh tanah | Ya ("Auto disarmed", bukan crash) |
